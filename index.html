@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Joashorts</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: single centered reading column, nav tabs for Home / Privacy / Terms */
+:root{
+  --bg:#fbfaf8; --surface:#ffffff; --fg:#1c1a1e; --muted:#615c66; --line:#e6e2ea; --accent:#e5195e;
+  --display:"Archivo",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#141216;--surface:#1c1a1f;--fg:#efecf2;--muted:#a29cab;--line:#2f2b34;--accent:#ff4d86;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141216;--surface:#1c1a1f;--fg:#efecf2;--muted:#a29cab;--line:#2f2b34;--accent:#ff4d86;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:680px;margin:0 auto;padding-block:40px 64px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.brand{font:800 1.5rem/1 var(--display);letter-spacing:-.02em}
+.brand span{color:var(--accent)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-weight:500;padding:6px 12px;border-radius:999px}
+nav a:hover{color:var(--fg)}
+nav a[aria-current="page"]{color:var(--fg);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1{font:700 2rem/1.15 var(--display);letter-spacing:-.02em;margin:36px 0 8px;text-wrap:balance}
+h2{font:700 1.15rem/1.3 var(--display);margin:32px 0 6px}
+p,li{max-width:65ch}
+.meta{color:var(--muted);font-size:.9rem;margin:0 0 20px}
+.lead{font-size:1.125rem;color:var(--muted)}
+.steps{display:grid;gap:12px;padding:0;margin:24px 0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}
+.steps li::before{content:counter(s);font:700 .9rem/32px var(--display);text-align:center;border-radius:50%;background:var(--accent);color:#fff;width:32px;height:32px}
+.note{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-top:28px}
+a{color:var(--accent)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <div class="brand">Joa<span>shorts</span></div>
+    <nav>
+      <a href="./" data-v="home">Home</a>
+      <a href="privacy.html" data-v="privacy">Privacy Policy</a>
+      <a href="terms.html" data-v="terms">Terms of Service</a>
+    </nav>
+  </header>
+
+  <section id="v-home">
+    <h1>Short videos, edited and posted from one place</h1>
+    <p class="lead">Joashorts is a personal tool that turns raw phone videos into vertical shorts and posts them to the creator's own TikTok and Instagram accounts.</p>
+    <ol class="steps">
+      <li><div><strong>Upload a raw video.</strong> Any phone clip, vertical or horizontal, in English, Tagalog or Taglish.</div></li>
+      <li><div><strong>Auto-edit.</strong> Word-by-word captions, silence trimming and zooms, rendered at 1080×1920.</div></li>
+      <li><div><strong>Review.</strong> The creator previews the finished video and writes the caption.</div></li>
+      <li><div><strong>Post with consent.</strong> After the creator logs in with TikTok and approves, the video is published to their own account only.</div></li>
+    </ol>
+    <div class="note">Joashorts posts only to accounts whose owner has logged in and approved access. It never posts without the creator's confirmation, and it does not read followers, messages or other people's content.</div>
+  </section>
+
+  <section id="v-privacy" hidden>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated November 30, 2026</p>
+    <p>This policy explains what Joashorts collects when you connect a TikTok or Instagram account, and how that information is used.</p>
+    <h2>Information we collect</h2>
+    <ul>
+      <li>Basic profile information from TikTok (open ID, display name, avatar) to show which account is connected.</li>
+      <li>Access tokens issued by TikTok or Instagram after you log in and approve access.</li>
+      <li>Videos and captions you upload for editing and posting.</li>
+    </ul>
+    <h2>How we use it</h2>
+    <p>Information is used only to edit your videos and publish them to your own account when you ask. We do not sell, rent or share your data with third parties, and we do not use it for advertising.</p>
+    <h2>Storage and retention</h2>
+    <p>Access tokens are stored privately and used only for posting. Uploaded videos are kept only as long as needed to edit and publish them, then deleted.</p>
+    <h2>Your choices</h2>
+    <p>You can revoke access at any time in your TikTok settings (Security and permissions, then Manage app permissions) or your Instagram settings (Apps and websites). Revoking access stops all posting immediately. You can also ask us to delete any stored data.</p>
+    <h2>Contact</h2>
+    <p>Questions about this policy: <strong>insignerica@gmail.com</strong></p>
+  </section>
+
+  <section id="v-terms" hidden>
+    <h1>Terms of Service</h1>
+    <p class="meta">Last updated November 30, 2026</p>
+    <p>By using Joashorts you agree to these terms.</p>
+    <h2>The service</h2>
+    <p>Joashorts edits videos you provide and, when you confirm, posts them to social media accounts you own and have connected.</p>
+    <h2>Your content</h2>
+    <p>You keep all rights to your videos. You confirm you have the right to post everything you upload, including music, footage and the people shown in it. You are responsible for following the community guidelines and terms of TikTok and Instagram.</p>
+    <h2>Acceptable use</h2>
+    <p>Do not use Joashorts to post spam, misleading content, or content that infringes someone else's rights, or to access accounts you do not own.</p>
+    <h2>Availability</h2>
+    <p>The service is provided as is, without warranties. Features may change, and posting depends on TikTok and Instagram keeping their APIs available.</p>
+    <h2>Ending use</h2>
+    <p>You can stop using Joashorts and revoke its access at any time. We may suspend access that breaks these terms.</p>
+    <h2>Contact</h2>
+    <p><strong>insignerica@gmail.com</strong></p>
+  </section>
+
+  <footer>© 2026 Joashorts · Operated by Joanna Rica Insigne · Philippines</footer>
+</div>
+
+<script>
+const views=["home","privacy","terms"];
+function show(){
+  const v=views.includes(location.hash.slice(1))?location.hash.slice(1):"home";
+  views.forEach(n=>document.getElementById("v-"+n).hidden=n!==v);
+  document.querySelectorAll("nav a").forEach(a=>a.toggleAttribute("aria-current",a.dataset.v===v)||a.dataset.v===v&&a.setAttribute("aria-current","page"));
+  document.querySelectorAll("nav a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  window.scrollTo(0,0);
+}
+addEventListener("hashchange",show);show();
+</script>
+
+</body>
+</html>
